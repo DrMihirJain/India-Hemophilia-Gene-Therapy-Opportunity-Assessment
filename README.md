@@ -58,23 +58,23 @@ How can gene therapy for hemophilia be commercially launched in India while bala
 
 ## Dashboard
 
-![Executive summary](assets/dashboard1.png)
+![Executive summary](Assets/dashboard1.png)
 
-![Marke sizing](assets/dashboard2.png)
+![Market sizing](Assets/dashboard2.png)
 
-![Economic analysis](assets/dashboard3.png)
+![Economic analysis](Assets/dashboard3.png)
 
-![Economic analysis](assets/dashboard4.png)
+![Economic analysis](Assets/dashboard4.png)
 
-![Budget and revenue](assets/dashboard5.png)
+![Budget and revenue](Assets/dashboard5.png)
 
-![Budget and revenue](assets/dashboard6.png)
+![Budget and revenue](Assets/dashboard6.png)
 
-![state readiness](assets/dashboard7.png)
+![state readiness](Assets/dashboard7.png)
 
-![Stratergic assesment](assets/dashboard8.png)
+![Stratergic assesment](Assets/dashboard8.png)
 
-![Stratergic assesment](assets/dashboard9.png)
+![Stratergic assesment](Assets/dashboard9.png)
 
 
 ---
